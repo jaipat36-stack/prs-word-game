@@ -1,0 +1,11 @@
+# PRS Word Game
+
+เกมแข่งขันสะกดคำศัพท์ภาษาอังกฤษ โรงเรียนผดุงราษฎร์ (Padoongrasdra School) สำหรับฉายขึ้นจอโปรเจคเตอร์
+
+- เปิดใช้งาน: https://jaipat36-stack.github.io/prs-word-game/
+- ไฟล์เดียว `index.html` (HTML + Tailwind CSS + JavaScript) ไม่ต้องติดตั้งอะไรเพิ่ม
+
+## คีย์ลัด
+- **Space**: สุ่มโจทย์ใหม่ + เริ่มจับเวลา / หยุดเวลา (แจ้งตอบ)
+- **Enter** (ในช่องคำตอบ): เปิด Cambridge Dictionary
+- **Esc**: ออกจากช่องพิมพ์
