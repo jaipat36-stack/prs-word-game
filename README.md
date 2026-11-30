@@ -3,6 +3,7 @@
 เกมแข่งขันสะกดคำศัพท์ภาษาอังกฤษ โรงเรียนผดุงราษฎร์ (Padoongrasdra School) สำหรับฉายขึ้นจอโปรเจคเตอร์
 
 - เปิดใช้งาน: https://jaipat36-stack.github.io/prs-word-game/
+- เวอร์ชันมีช่อง PIP มุมบนขวา: https://jaipat36-stack.github.io/prs-word-game/pip.html
 - กระดานคะแนน (เปิดอีกเครื่อง): https://jaipat36-stack.github.io/prs-word-game/score.html
 - ไฟล์เดียว `index.html` (HTML + Tailwind CSS + JavaScript) ไม่ต้องติดตั้งอะไรเพิ่ม
 
